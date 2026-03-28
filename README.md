@@ -173,12 +173,6 @@ Instead of showing only one scheduling approach, this project combines:
 
 That makes it useful both as a **working software demo** and as a **research-style academic project**.
 
-## Author
-
-Mini Project Team  
-B.Tech CSE - Fog Computing & Scheduling
-
----
 
 <p align="center">
   Built for simulation, comparison, and presentation-ready fog scheduling research.
